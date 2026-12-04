@@ -1,0 +1,27 @@
+# Secrets
+.env
+*.key
+
+# Scraped data and embeddings (too large for git; rebuild with scraper/)
+scraper/presidential_speech_text/
+*_embeddings*.csv
+trump_speeches*.csv
+*.faiss
+
+# Model outputs and checkpoints
+output/
+checkpoints/
+*.safetensors
+*.bin
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
+
+# Local scratch folder
+_staging/

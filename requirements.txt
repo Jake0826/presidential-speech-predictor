@@ -1,0 +1,30 @@
+# Data collection and cleaning
+requests
+beautifulsoup4
+html5lib
+aiohttp
+pandas
+numpy
+tqdm
+matplotlib
+google-cloud-storage
+
+# Retrieval
+openai
+tiktoken
+faiss-cpu
+sentence-transformers
+
+# Fine-tuning (GPU required)
+torch
+transformers
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+huggingface_hub
+
+# Evaluation
+nltk
+scikit-learn
